@@ -1,0 +1,1741 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A4510BEA-4EAF-479A-8B58-99C20C06912F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TechDefenderSbd_HRM</RootNamespace>
+    <AssemblyName>TechDefenderSbd_HRM</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationIcon>Icon.ico</ApplicationIcon>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+    <PublishUrl>C:\Users\Tech Defenders BD\Desktop\MYERP\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>1</ApplicationRevision>
+    <ApplicationVersion>1.0.1.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>9D80299DEF0A024487FA2C58C6DB4F1F6A46BE85</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>TechDefenderSbd_HRM_1_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.CrystalReports.Engine.1.0.0\lib\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Enterprise.Viewing.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.Enterprise.Viewing.ReportSource.13.0.4003\lib\net40\CrystalDecisions.Enterprise.Viewing.ReportSource.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CommonObjectModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CommonObjectModel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.CubeDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.CubeDefModel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.DataDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.DataDefModel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalReports.ReportAppServer.ReportDefModel.13.0.4003\lib\net40\CrystalDecisions.ReportAppServer.ReportDefModel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.ReportSource.1.0.0\lib\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.Shared.1.0.0\lib\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <HintPath>..\packages\CrystalDecisions.Windows.Forms.1.0.0\lib\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files (x86)\Microsoft Visual Studio 12.0\Visual Studio Tools for Office\PIA\Office15\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1576.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Net">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Annual_Leave_Payment_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Annual_Leave_Payment_Report.Designer.cs">
+      <DependentUpon>Annual_Leave_Payment_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Attendance Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Attendance Reports.Designer.cs">
+      <DependentUpon>Attendance Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Attendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Attendance.designer.cs">
+      <DependentUpon>Attendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Attendance_Delete_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Attendance_Delete_Approval.Designer.cs">
+      <DependentUpon>Attendance_Delete_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Attendance_Row_Data_Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Attendance_Row_Data_Update.Designer.cs">
+      <DependentUpon>Attendance_Row_Data_Update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Data_Transfar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Data_Transfar.Designer.cs">
+      <DependentUpon>Data_Transfar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Form_Gate_Data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Form_Gate_Data.designer.cs">
+      <DependentUpon>Form_Gate_Data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\In_Out_Time_Adjust.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\In_Out_Time_Adjust.Designer.cs">
+      <DependentUpon>In_Out_Time_Adjust.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Late Permition Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Late Permition Entry.Designer.cs">
+      <DependentUpon>Late Permition Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Late_Entry_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Late_Entry_Approval.Designer.cs">
+      <DependentUpon>Late_Entry_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Late_permission_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Late_permission_Approval.Designer.cs">
+      <DependentUpon>Late_permission_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Manual_Attendance_2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Manual_Attendance_2.Designer.cs">
+      <DependentUpon>Manual_Attendance_2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Manula_Attendance_Update_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Manula_Attendance_Update_Form.Designer.cs">
+      <DependentUpon>Manula_Attendance_Update_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\OT Adjustment Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\OT Adjustment Information.Designer.cs">
+      <DependentUpon>OT Adjustment Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\OT_Adjust_Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\OT_Adjust_Information.Designer.cs">
+      <DependentUpon>OT_Adjust_Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Process_Attendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Process_Attendance.Designer.cs">
+      <DependentUpon>Process_Attendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Shift_Change.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Shift_Change.Designer.cs">
+      <DependentUpon>Shift_Change.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Shift_Changing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Shift_Changing.designer.cs">
+      <DependentUpon>Shift_Changing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Special Day Declare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Special Day Declare.designer.cs">
+      <DependentUpon>Special Day Declare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\Team Wise Employee Setup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\Team Wise Employee Setup.Designer.cs">
+      <DependentUpon>Team Wise Employee Setup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance_System.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance_System.Designer.cs">
+      <DependentUpon>Attendance_System.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Connection\Connection_HR.cs" />
+    <Compile Include="Connection\HiKDB_connection.cs" />
+    <Compile Include="Connection\Varify_Connection_Apperals.cs" />
+    <Compile Include="Connection\Varify_Connection_Design.cs" />
+    <Compile Include="Connection\Varify_Connection_FALU2.cs" />
+    <Compile Include="Connection\Varify_Connection_FLL.cs" />
+    <Compile Include="Database_Backup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Database_Backup.Designer.cs">
+      <DependentUpon>Database_Backup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Discipline Notice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Discipline Notice.Designer.cs">
+      <DependentUpon>Discipline Notice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee Re_Active.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee Re_Active.Designer.cs">
+      <DependentUpon>Employee Re_Active.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee System.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee System.designer.cs">
+      <DependentUpon>Employee System.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeeUpload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeeUpload.Designer.cs">
+      <DependentUpon>EmployeeUpload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Bank_Account_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Bank_Account_Entry.Designer.cs">
+      <DependentUpon>Bank_Account_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Download Employe Picture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Download Employe Picture.designer.cs">
+      <DependentUpon>Download Employe Picture.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee Delete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee Delete.Designer.cs">
+      <DependentUpon>Employee Delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee Information Change Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee Information Change Update.Designer.cs">
+      <DependentUpon>Employee Information Change Update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee Upload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee Upload.Designer.cs">
+      <DependentUpon>Employee Upload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee verify List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee verify List.Designer.cs">
+      <DependentUpon>Employee verify List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee Verify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee Verify.Designer.cs">
+      <DependentUpon>Employee Verify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_Entry.designer.cs">
+      <DependentUpon>Employee_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee_information_Change.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_information_Change.Designer.cs">
+      <DependentUpon>Employee_information_Change.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee_Information_Change_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_Information_Change_Approval.Designer.cs">
+      <DependentUpon>Employee_Information_Change_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee_Seperations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_Seperations.Designer.cs">
+      <DependentUpon>Employee_Seperations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Employee_Seperation_Confirm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_Seperation_Confirm.Designer.cs">
+      <DependentUpon>Employee_Seperation_Confirm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Increment_Details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Increment_Details.Designer.cs">
+      <DependentUpon>Increment_Details.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Operator_Skill_Informations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Operator_Skill_Informations.Designer.cs">
+      <DependentUpon>Operator_Skill_Informations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Personal Information Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Personal Information Update.designer.cs">
+      <DependentUpon>Personal Information Update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Probation TimeDismiss letter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Probation TimeDismiss letter.Designer.cs">
+      <DependentUpon>Probation TimeDismiss letter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Lefty_Letter_Issue.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Lefty_Letter_Issue.Designer.cs">
+      <DependentUpon>Lefty_Letter_Issue.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance\General Duty Declare.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Attendance\General Duty Declare.Designer.cs">
+      <DependentUpon>General Duty Declare.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Punch_Card_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Punch_Card_Entry.Designer.cs">
+      <DependentUpon>Punch_Card_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Training_Information_Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Training_Information_Update.Designer.cs">
+      <DependentUpon>Training_Information_Update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExcelEngine.cs" />
+    <Compile Include="Holiday\Employee_Wise_Holidays.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Holiday\Employee_Wise_Holidays.Designer.cs">
+      <DependentUpon>Employee_Wise_Holidays.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Holiday\Holidays_Apply.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Holiday\Holidays_Apply.designer.cs">
+      <DependentUpon>Holidays_Apply.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IApplication.cs" />
+    <Compile Include="IE_Planing\Manpower.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IE_Planing\Manpower.Designer.cs">
+      <DependentUpon>Manpower.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Increments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Increments.Designer.cs">
+      <DependentUpon>Increments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Anual_Leave_Payment_Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Anual_Leave_Payment_Process.Designer.cs">
+      <DependentUpon>Anual_Leave_Payment_Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Leave Approved.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Leave Approved.Designer.cs">
+      <DependentUpon>Leave Approved.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Short_Leave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Short_Leave.Designer.cs">
+      <DependentUpon>Short_Leave.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Years_Wise_Annual_Leave_Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Years_Wise_Annual_Leave_Process.Designer.cs">
+      <DependentUpon>Years_Wise_Annual_Leave_Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Left_Out_list.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Left_Out_list.designer.cs">
+      <DependentUpon>Left_Out_list.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Piece_Rate\Production Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Piece_Rate\Production Entry.Designer.cs">
+      <DependentUpon>Production Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Repors_Views\Attendance Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Repors_Views\Attendance Information.Designer.cs">
+      <DependentUpon>Attendance Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Account_No_Upload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Account_No_Upload.designer.cs">
+      <DependentUpon>Account_No_Upload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Deduction or Earning Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Deduction or Earning Approval.designer.cs">
+      <DependentUpon>Deduction or Earning Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Deduction or Earning.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Deduction or Earning.designer.cs">
+      <DependentUpon>Deduction or Earning.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Increment Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Increment Entry.Designer.cs">
+      <DependentUpon>Increment Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Increment_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Increment_Approval.Designer.cs">
+      <DependentUpon>Increment_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Increment_Entry_new.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Increment_Entry_new.Designer.cs">
+      <DependentUpon>Increment_Entry_new.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Increment_Send_For_Approval.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Increment_Send_For_Approval.Designer.cs">
+      <DependentUpon>Increment_Send_For_Approval.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Manual_Increment_upload.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Manual_Increment_upload.Designer.cs">
+      <DependentUpon>Manual_Increment_upload.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Payment_Status_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Payment_Status_Setting.Designer.cs">
+      <DependentUpon>Payment_Status_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Payroll_Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Payroll_Reports.Designer.cs">
+      <DependentUpon>Payroll_Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Staff Increment List View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Staff Increment List View.Designer.cs">
+      <DependentUpon>Staff Increment List View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Advance Salary Policy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Advance Salary Policy.Designer.cs">
+      <DependentUpon>Advance Salary Policy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Annual_Leave_Payment_Policy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Annual_Leave_Payment_Policy.Designer.cs">
+      <DependentUpon>Annual_Leave_Payment_Policy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Designation Catagory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Designation Catagory.Designer.cs">
+      <DependentUpon>Designation Catagory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Job_Description.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Job_Description.Designer.cs">
+      <DependentUpon>Job_Description.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Overtime_Planing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Overtime_Planing.Designer.cs">
+      <DependentUpon>Overtime_Planing.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Training Head.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Training Head.Designer.cs">
+      <DependentUpon>Training Head.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Training_Subject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Training_Subject.Designer.cs">
+      <DependentUpon>Training_Subject.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\User_Access_Panel\Main_Menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\User_Access_Panel\Main_Menu.Designer.cs">
+      <DependentUpon>Main_Menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\User_Access_Panel\User Access Control Panel Main View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\User_Access_Panel\User Access Control Panel Main View.Designer.cs">
+      <DependentUpon>User Access Control Panel Main View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="Store\Create Product Head.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store\Create Product Head.Designer.cs">
+      <DependentUpon>Create Product Head.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Store\Create Product Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store\Create Product Information.Designer.cs">
+      <DependentUpon>Create Product Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Store\Product Delivery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store\Product Delivery.Designer.cs">
+      <DependentUpon>Product Delivery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Store\Product Receive Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store\Product Receive Information.Designer.cs">
+      <DependentUpon>Product Receive Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Store\Receive Approved.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Store\Receive Approved.Designer.cs">
+      <DependentUpon>Receive Approved.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Summary_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Summary_View.Designer.cs">
+      <DependentUpon>Summary_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Training Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Training Information.Designer.cs">
+      <DependentUpon>Training Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User Log In.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>User Log In.resx</DependentUpon>
+    </Compile>
+    <Compile Include="User Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User Login.Designer.cs">
+      <DependentUpon>User Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Account_List_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Account_List_View.Designer.cs">
+      <DependentUpon>Account_List_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Annual_Leave_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Annual_Leave_View.Designer.cs">
+      <DependentUpon>Annual_Leave_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Attandance_Report_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Attandance_Report_View.Designer.cs">
+      <DependentUpon>Attandance_Report_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Discipline_Notice_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Discipline_Notice_View.Designer.cs">
+      <DependentUpon>Discipline_Notice_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\From_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\From_View.Designer.cs">
+      <DependentUpon>From_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave_Information.Designer.cs">
+      <DependentUpon>Leave_Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Payroll Information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Payroll Information.Designer.cs">
+      <DependentUpon>Payroll Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Probation Time Extension.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Probation Time Extension.Designer.cs">
+      <DependentUpon>Probation Time Extension.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Increment_Sheet_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Increment_Sheet_View.Designer.cs">
+      <DependentUpon>Increment_Sheet_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Increment_View_By_IE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Increment_View_By_IE.Designer.cs">
+      <DependentUpon>Increment_View_By_IE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Information_Change_letter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Information_Change_letter.Designer.cs">
+      <DependentUpon>Information_Change_letter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Latter_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Latter_View.Designer.cs">
+      <DependentUpon>Latter_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Leave_Report_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Leave_Report_View.Designer.cs">
+      <DependentUpon>Leave_Report_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Lefty_list_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Lefty_list_View.Designer.cs">
+      <DependentUpon>Lefty_list_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Payroll_Reports_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Payroll_Reports_View.Designer.cs">
+      <DependentUpon>Payroll_Reports_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Production_Bill_Entry.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Production_Bill_Entry.Designer.cs">
+      <DependentUpon>Production_Bill_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Reports_Views.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Reports_Views.Designer.cs">
+      <DependentUpon>Reports_Views.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Advance_Salary_Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Advance_Salary_Process.designer.cs">
+      <DependentUpon>Advance_Salary_Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Allowance Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Allowance Process.Designer.cs">
+      <DependentUpon>Allowance Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Festival Bonus Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Festival Bonus Process.designer.cs">
+      <DependentUpon>Festival Bonus Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Full Final Sattlement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Full Final Sattlement.Designer.cs">
+      <DependentUpon>Full Final Sattlement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Maternity Payment Process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Maternity Payment Process.Designer.cs">
+      <DependentUpon>Maternity Payment Process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Process_Pay_System.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Process_Pay_System.Designer.cs">
+      <DependentUpon>Process_Pay_System.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Brack_Down_Option.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Brack_Down_Option.Designer.cs">
+      <DependentUpon>Brack_Down_Option.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Create_Bank_Informations.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Create_Bank_Informations.Designer.cs">
+      <DependentUpon>Create_Bank_Informations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\District_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\District_List.Designer.cs">
+      <DependentUpon>District_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Division List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Division List.Designer.cs">
+      <DependentUpon>Division List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Festival Bonus Policy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Festival Bonus Policy.designer.cs">
+      <DependentUpon>Festival Bonus Policy.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Lock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Lock.Designer.cs">
+      <DependentUpon>Lock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Upzila_information.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Upzila_information.Designer.cs">
+      <DependentUpon>Upzila_information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\User_Access.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\User_Access.designer.cs">
+      <DependentUpon>User_Access.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Connection\Connection_String.cs" />
+    <Compile Include="Employee\Employee_Separation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Employee_Separation.Designer.cs">
+      <DependentUpon>Employee_Separation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Employee\Form_Employee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Employee\Form_Employee.designer.cs">
+      <DependentUpon>Form_Employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Leave_Allowca.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Leave_Allowca.designer.cs">
+      <DependentUpon>Leave_Allowca.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Leave_Application.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Leave_Application.designer.cs">
+      <DependentUpon>Leave_Application.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Leave_process.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Leave_process.Designer.cs">
+      <DependentUpon>Leave_process.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Leave\Month_Wise_leave_Set.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Leave\Month_Wise_leave_Set.Designer.cs">
+      <DependentUpon>Month_Wise_leave_Set.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main_From.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main_From.designer.cs">
+      <DependentUpon>Main_From.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Bank_Forwording.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Bank_Forwording.Designer.cs">
+      <DependentUpon>Bank_Forwording.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Deduction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Deduction.Designer.cs">
+      <DependentUpon>Deduction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Salary\Process_Salary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Salary\Process_Salary.designer.cs">
+      <DependentUpon>Process_Salary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Allowance_Set.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Allowance_Set.Designer.cs">
+      <DependentUpon>Allowance_Set.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Branch_Name.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Branch_Name.Designer.cs">
+      <DependentUpon>Form_Branch_Name.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Catagory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Catagory.Designer.cs">
+      <DependentUpon>Form_Catagory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Company_Name.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Company_Name.Designer.cs">
+      <DependentUpon>Form_Company_Name.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Department_Name.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Department_Name.Designer.cs">
+      <DependentUpon>Form_Department_Name.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Designation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Designation.Designer.cs">
+      <DependentUpon>Form_Designation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Floor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Floor.Designer.cs">
+      <DependentUpon>Form_Floor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Line_Name.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Line_Name.Designer.cs">
+      <DependentUpon>Form_Line_Name.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Section_name.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Section_name.Designer.cs">
+      <DependentUpon>Form_Section_name.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Shift.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Form_Shift.Designer.cs">
+      <DependentUpon>Form_Shift.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Company\Work_Type.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Company\Work_Type.designer.cs">
+      <DependentUpon>Work_Type.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\Create User.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Create User.designer.cs">
+      <DependentUpon>Create User.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Annual_Leave_Payment_Report.resx">
+      <DependentUpon>Annual_Leave_Payment_Report.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Attendance Reports.resx">
+      <DependentUpon>Attendance Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Attendance.resx">
+      <DependentUpon>Attendance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Attendance_Delete_Approval.resx">
+      <DependentUpon>Attendance_Delete_Approval.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Attendance_Row_Data_Update.resx">
+      <DependentUpon>Attendance_Row_Data_Update.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Data_Transfar.resx">
+      <DependentUpon>Data_Transfar.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Form_Gate_Data.resx">
+      <DependentUpon>Form_Gate_Data.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\In_Out_Time_Adjust.resx">
+      <DependentUpon>In_Out_Time_Adjust.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Late Permition Entry.resx">
+      <DependentUpon>Late Permition Entry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Late_Entry_Approval.resx">
+      <DependentUpon>Late_Entry_Approval.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Late_permission_Approval.resx">
+      <DependentUpon>Late_permission_Approval.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Manual_Attendance_2.resx">
+      <DependentUpon>Manual_Attendance_2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Manula_Attendance_Update_Form.resx">
+      <DependentUpon>Manula_Attendance_Update_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\OT Adjustment Information.resx">
+      <DependentUpon>OT Adjustment Information.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\OT_Adjust_Information.resx">
+      <DependentUpon>OT_Adjust_Information.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Process_Attendance.resx">
+      <DependentUpon>Process_Attendance.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Shift_Change.resx">
+      <DependentUpon>Shift_Change.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Shift_Changing.resx">
+      <DependentUpon>Shift_Changing.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Special Day Declare.resx">
+      <DependentUpon>Special Day Declare.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\Team Wise Employee Setup.resx">
+      <DependentUpon>Team Wise Employee Setup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance_System.resx">
+      <DependentUpon>Attendance_System.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Database_Backup.resx">
+      <DependentUpon>Database_Backup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Discipline Notice.resx">
+      <DependentUpon>Discipline Notice.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee Re_Active.resx">
+      <DependentUpon>Employee Re_Active.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee System.resx">
+      <DependentUpon>Employee System.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeeUpload.resx">
+      <DependentUpon>EmployeeUpload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Bank_Account_Entry.resx">
+      <DependentUpon>Bank_Account_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Download Employe Picture.resx">
+      <DependentUpon>Download Employe Picture.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee Delete.resx">
+      <DependentUpon>Employee Delete.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee Information Change Update.resx">
+      <DependentUpon>Employee Information Change Update.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee Upload.resx">
+      <DependentUpon>Employee Upload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee verify List.resx">
+      <DependentUpon>Employee verify List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee Verify.resx">
+      <DependentUpon>Employee Verify.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_Entry.resx">
+      <DependentUpon>Employee_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_information_Change.resx">
+      <DependentUpon>Employee_information_Change.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_Information_Change_Approval.resx">
+      <DependentUpon>Employee_Information_Change_Approval.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_Seperations.resx">
+      <DependentUpon>Employee_Seperations.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_Seperation_Confirm.resx">
+      <DependentUpon>Employee_Seperation_Confirm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Increment_Details.resx">
+      <DependentUpon>Increment_Details.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Operator_Skill_Informations.resx">
+      <DependentUpon>Operator_Skill_Informations.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Personal Information Update.resx">
+      <DependentUpon>Personal Information Update.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Probation TimeDismiss letter.resx">
+      <DependentUpon>Probation TimeDismiss letter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Lefty_Letter_Issue.resx">
+      <DependentUpon>Lefty_Letter_Issue.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Attendance\General Duty Declare.resx">
+      <DependentUpon>General Duty Declare.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Punch_Card_Entry.resx">
+      <DependentUpon>Punch_Card_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Training_Information_Update.resx">
+      <DependentUpon>Training_Information_Update.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Holiday\Employee_Wise_Holidays.resx">
+      <DependentUpon>Employee_Wise_Holidays.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Holiday\Holidays_Apply.resx">
+      <DependentUpon>Holidays_Apply.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IE_Planing\Manpower.resx">
+      <DependentUpon>Manpower.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Increments.resx">
+      <DependentUpon>Increments.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Anual_Leave_Payment_Process.resx">
+      <DependentUpon>Anual_Leave_Payment_Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Leave Approved.resx">
+      <DependentUpon>Leave Approved.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Short_Leave.resx">
+      <DependentUpon>Short_Leave.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Years_Wise_Annual_Leave_Process.resx">
+      <DependentUpon>Years_Wise_Annual_Leave_Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Left_Out_list.resx">
+      <DependentUpon>Left_Out_list.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Piece_Rate\Production Entry.resx">
+      <DependentUpon>Production Entry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Repors_Views\Attendance Information.resx">
+      <DependentUpon>Attendance Information.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Account_No_Upload.resx">
+      <DependentUpon>Account_No_Upload.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Deduction or Earning Approval.resx">
+      <DependentUpon>Deduction or Earning Approval.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Deduction or Earning.resx">
+      <DependentUpon>Deduction or Earning.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Increment Entry.resx">
+      <DependentUpon>Increment Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Increment_Approval.resx">
+      <DependentUpon>Increment_Approval.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Increment_Entry_new.resx">
+      <DependentUpon>Increment_Entry_new.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Increment_Send_For_Approval.resx">
+      <DependentUpon>Increment_Send_For_Approval.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Manual_Increment_upload.resx">
+      <DependentUpon>Manual_Increment_upload.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Payment_Status_Setting.resx">
+      <DependentUpon>Payment_Status_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Payroll_Reports.resx">
+      <DependentUpon>Payroll_Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Staff Increment List View.resx">
+      <DependentUpon>Staff Increment List View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Advance Salary Policy.resx">
+      <DependentUpon>Advance Salary Policy.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Annual_Leave_Payment_Policy.resx">
+      <DependentUpon>Annual_Leave_Payment_Policy.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Designation Catagory.resx">
+      <DependentUpon>Designation Catagory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Job_Description.resx">
+      <DependentUpon>Job_Description.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Overtime_Planing.resx">
+      <DependentUpon>Overtime_Planing.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Training Head.resx">
+      <DependentUpon>Training Head.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Training_Subject.resx">
+      <DependentUpon>Training_Subject.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\User_Access_Panel\Main_Menu.resx">
+      <DependentUpon>Main_Menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\User_Access_Panel\User Access Control Panel Main View.resx">
+      <DependentUpon>User Access Control Panel Main View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store\Create Product Head.resx">
+      <DependentUpon>Create Product Head.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store\Create Product Information.resx">
+      <DependentUpon>Create Product Information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store\Product Delivery.resx">
+      <DependentUpon>Product Delivery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store\Product Receive Information.resx">
+      <DependentUpon>Product Receive Information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Store\Receive Approved.resx">
+      <DependentUpon>Receive Approved.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Summary_View.resx">
+      <DependentUpon>Summary_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Training Information.resx">
+      <DependentUpon>Training Information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Log In.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>User Log In.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User Login.resx">
+      <DependentUpon>User Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Account_List_View.resx">
+      <DependentUpon>Account_List_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Annual_Leave_View.resx">
+      <DependentUpon>Annual_Leave_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Attandance_Report_View.resx">
+      <DependentUpon>Attandance_Report_View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Discipline_Notice_View.resx">
+      <DependentUpon>Discipline_Notice_View.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\From_View.resx">
+      <DependentUpon>From_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave_Information.resx">
+      <DependentUpon>Leave_Information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Payroll Information.resx">
+      <DependentUpon>Payroll Information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Probation Time Extension.resx">
+      <DependentUpon>Probation Time Extension.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Increment_Sheet_View.resx">
+      <DependentUpon>Increment_Sheet_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Increment_View_By_IE.resx">
+      <DependentUpon>Increment_View_By_IE.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Information_Change_letter.resx">
+      <DependentUpon>Information_Change_letter.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Latter_View.resx">
+      <DependentUpon>Latter_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Leave_Report_View.resx">
+      <DependentUpon>Leave_Report_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Lefty_list_View.resx">
+      <DependentUpon>Lefty_list_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Payroll_Reports_View.resx">
+      <DependentUpon>Payroll_Reports_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Production_Bill_Entry.resx">
+      <DependentUpon>Production_Bill_Entry.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Reports_Views.resx">
+      <DependentUpon>Reports_Views.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Advance_Salary_Process.resx">
+      <DependentUpon>Advance_Salary_Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Allowance Process.resx">
+      <DependentUpon>Allowance Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Festival Bonus Process.resx">
+      <DependentUpon>Festival Bonus Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Full Final Sattlement.resx">
+      <DependentUpon>Full Final Sattlement.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Maternity Payment Process.resx">
+      <DependentUpon>Maternity Payment Process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Process_Pay_System.resx">
+      <DependentUpon>Process_Pay_System.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Brack_Down_Option.resx">
+      <DependentUpon>Brack_Down_Option.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Create_Bank_Informations.resx">
+      <DependentUpon>Create_Bank_Informations.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\District_List.resx">
+      <DependentUpon>District_List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Division List.resx">
+      <DependentUpon>Division List.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Festival Bonus Policy.resx">
+      <DependentUpon>Festival Bonus Policy.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Lock.resx">
+      <DependentUpon>Lock.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Upzila_information.resx">
+      <DependentUpon>Upzila_information.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\User_Access.resx">
+      <DependentUpon>User_Access.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Employee_Separation.resx">
+      <DependentUpon>Employee_Separation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Employee\Form_Employee.resx">
+      <DependentUpon>Form_Employee.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Leave_Allowca.resx">
+      <DependentUpon>Leave_Allowca.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Leave_Application.resx">
+      <DependentUpon>Leave_Application.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Leave_process.resx">
+      <DependentUpon>Leave_process.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Leave\Month_Wise_leave_Set.resx">
+      <DependentUpon>Month_Wise_leave_Set.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main_From.resx">
+      <DependentUpon>Main_From.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Bank_Forwording.resx">
+      <DependentUpon>Bank_Forwording.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Deduction.resx">
+      <DependentUpon>Deduction.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Salary\Process_Salary.resx">
+      <DependentUpon>Process_Salary.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Allowance_Set.resx">
+      <DependentUpon>Allowance_Set.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Branch_Name.resx">
+      <DependentUpon>Form_Branch_Name.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Catagory.resx">
+      <DependentUpon>Form_Catagory.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Company_Name.resx">
+      <DependentUpon>Form_Company_Name.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Department_Name.resx">
+      <DependentUpon>Form_Department_Name.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Designation.resx">
+      <DependentUpon>Form_Designation.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Floor.resx">
+      <DependentUpon>Form_Floor.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Line_Name.resx">
+      <DependentUpon>Form_Line_Name.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Section_name.resx">
+      <DependentUpon>Form_Section_name.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Form_Shift.resx">
+      <DependentUpon>Form_Shift.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Company\Work_Type.resx">
+      <DependentUpon>Work_Type.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Create User.resx">
+      <DependentUpon>Create User.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\Salary_Brack_down.resx">
+      <DependentUpon>Salary_Brack_down.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Service_Book_View.resx">
+      <DependentUpon>Service_Book_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Staff_increment_View.resx">
+      <DependentUpon>Staff_increment_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\Training_View.resx">
+      <DependentUpon>Training_View.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\View_leave_Application.resx">
+      <DependentUpon>View_leave_Application.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\View_Miss_Punch.resx">
+      <DependentUpon>View_Miss_Punch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\View_OT_Plan.resx">
+      <DependentUpon>View_OT_Plan.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View_Service_book.resx">
+      <DependentUpon>View_Service_book.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Settings\Salary_Brack_down.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\Salary_Brack_down.Designer.cs">
+      <DependentUpon>Salary_Brack_down.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Service_Book_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Service_Book_View.Designer.cs">
+      <DependentUpon>Service_Book_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Staff_increment_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Staff_increment_View.Designer.cs">
+      <DependentUpon>Staff_increment_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\Training_View.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\Training_View.Designer.cs">
+      <DependentUpon>Training_View.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\View_leave_Application.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\View_leave_Application.Designer.cs">
+      <DependentUpon>View_leave_Application.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\View_Miss_Punch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\View_Miss_Punch.Designer.cs">
+      <DependentUpon>View_Miss_Punch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\View_OT_Plan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\View_OT_Plan.Designer.cs">
+      <DependentUpon>View_OT_Plan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View_Service_book.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View_Service_book.designer.cs">
+      <DependentUpon>View_Service_book.cs</DependentUpon>
+    </Compile>
+    <None Include="TechDefenderSbd_HRM_1_TemporaryKey.pfx" />
+    <None Include="TechDefenderSbd_HRM_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tech Defendersbd Official Logo.png" />
+    <None Include="Resources\Tech-Defendersbd-ERP-Wallpaper.jpg" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="icon\Login\private-lock.ico" />
+    <None Include="icon\Login\icons8-name-50.ico" />
+    <None Include="icon\Login\calendar.ico" />
+    <Content Include="Dooffy-Characters-B1.ico" />
+    <Content Include="Icon.ico" />
+    <None Include="Resources\Screenshot_3.jpg" />
+    <None Include="Resources\images.png" />
+    <None Include="Resources\View-refresh_Gion_simple.svg.png" />
+    <None Include="Resources\Untitled-11.jpg" />
+    <None Include="Resources\Capture.JPG" />
+    <None Include="Resources\02.jpg" />
+    <None Include="Resources\Untitled-1.jpg" />
+    <None Include="Resources\b-soft-infotech-vinayakanagara-mysore-online-shopping-websites-vmf6x6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
