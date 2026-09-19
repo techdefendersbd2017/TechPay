@@ -75,11 +75,11 @@ namespace TechDefenderSbd_HRM.Settings.Company
 
         private void button1_Click(object sender, EventArgs e)
         {
-            con = conn.openConnection();
+            con.Open();
             {
-                // আগে চেক করব comboBox1.SelectedValue ডাটাবেজে আছে কিনা
-                SqlCommand checkCmd = new SqlCommand("SELECT COUNT(*) FROM tb_job_disciption WHERE Designation_Code = @DesignationCode", con);
-                checkCmd.Parameters.AddWithValue("@DesignationCode", comboBox1.SelectedValue);
+                // Check if Designation_Code already exists
+                SqlCommand checkCmd = new SqlCommand("SELECT COUNT(*) FROM [techdefendersbd].[tb_Job_Description] WHERE Designation_Code = @DesignationCode", con);
+                checkCmd.Parameters.AddWithValue("@DesignationCode", comboBox1.SelectedValue ?? DBNull.Value);
 
                 int count = (int)checkCmd.ExecuteScalar();
 
@@ -89,16 +89,16 @@ namespace TechDefenderSbd_HRM.Settings.Company
                 }
                 else
                 {
-                    SqlCommand cmd = new SqlCommand(@"
-            INSERT INTO tb_job_disciption
-            (Designation_Code, Purpose_the_work, Responsibilities, Report_To1, Report_To2)
-            VALUES (@DesignationCode, @PurposeWork, @Responsibilities, @ReportTo1, @ReportTo2)", con);
+                    SqlCommand cmd = new SqlCommand(@"INSERT INTO [techdefendersbd].[tb_Job_Description](enty_Code, Designation_Code, Purpose_the_work, Responsibilities, Report_To1, Report_To2) 
+                                        VALUES (@EntyCode, @DesignationCode, @PurposeWork, @Responsibilities, @ReportTo1, @ReportTo2)", con);
 
-                    cmd.Parameters.AddWithValue("@DesignationCode", comboBox1.SelectedValue);
+                    // Generate a unique entry code (e.g., using GUID)
+                    cmd.Parameters.AddWithValue("@EntyCode", Guid.NewGuid().ToString());
+                    cmd.Parameters.AddWithValue("@DesignationCode", comboBox1.SelectedValue ?? DBNull.Value);
                     cmd.Parameters.AddWithValue("@PurposeWork", textBox1.Text);
                     cmd.Parameters.AddWithValue("@Responsibilities", textBox2.Text);
-                    cmd.Parameters.AddWithValue("@ReportTo1", comboBox2.SelectedValue);
-                    cmd.Parameters.AddWithValue("@ReportTo2", comboBox3.SelectedValue);
+                    cmd.Parameters.AddWithValue("@ReportTo1", comboBox2.SelectedValue ?? DBNull.Value);
+                    cmd.Parameters.AddWithValue("@ReportTo2", comboBox3.SelectedValue ?? DBNull.Value);
 
                     cmd.ExecuteNonQuery();
                     MessageBox.Show("Save Successful", "Tech Defenders BD", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -111,7 +111,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
         {
             con = conn.openConnection();
             {
-                SqlCommand cmd = new SqlCommand("Update tb_job_disciption Set Purpose_the_work='" + textBox1.Text + "' ,Responsibilities='" + textBox2.Text + "',Report_To1='" + comboBox2.SelectedValue + "',Report_To2='" + comboBox3.SelectedValue + "' where Designation_Code='" + comboBox1.SelectedValue + "' ", con);
+                SqlCommand cmd = new SqlCommand("Update tb_Job_Description Set Purpose_the_work='" + textBox1.Text + "' ,Responsibilities='" + textBox2.Text + "',Report_To1='" + comboBox2.SelectedValue + "',Report_To2='" + comboBox3.SelectedValue + "' where Designation_Code='" + comboBox1.SelectedValue + "' ", con);
                 cmd.ExecuteNonQuery();
                 MessageBox.Show("Update Sucessful", "Tech Defenders BD", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
@@ -124,7 +124,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
             {
                 try
                 {
-                    string sql = "Select * from tb_job_disciption where Designation_Code='" + comboBox1.SelectedValue + "'";
+                    string sql = "Select * from tb_Job_Description where Designation_Code='" + comboBox1.SelectedValue + "'";
                     con = conn.openConnection();
                     {
                         cmd = new SqlCommand(sql, con);

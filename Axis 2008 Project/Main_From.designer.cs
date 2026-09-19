@@ -1244,7 +1244,7 @@
             this.KeyPreview = true;
             this.Name = "Main_From";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Fame Apperals";
+            this.Text = "Tech Pay";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Main_From_FormClosing);
             this.Load += new System.EventHandler(this.Main_From_Load);
