@@ -5283,22 +5283,40 @@ namespace TechDefenderSbd_HRM.Leave
             }
         }
 
-        private void departmentToolStripMenuItem1_Click(object sender, EventArgs e)
+
+
+
+
+
+
+        private void OpenWebPage(string pageUrl)
         {
-            if ((Application.OpenForms["Form_Department_Name"] as Form_Department_Name) != null)
+            foreach (Form child in this.MdiChildren)
             {
-                MessageBox.Show("This Fantion Al-ready Open");
+                WebView existing = child as WebView;
+                if (existing != null &&
+                    string.Equals(existing.PageUrl, pageUrl, StringComparison.OrdinalIgnoreCase))
+                {
+                    if (existing.WindowState == FormWindowState.Minimized)
+                        existing.WindowState = FormWindowState.Normal;
+
+                    existing.Activate();
+                    return;
+                }
             }
-            else
-            {
-                Form_Department_Name from = new Form_Department_Name();
-                from.MdiParent = this;
-                from.Show();
-            }
+
+            WebView frm = new WebView(pageUrl);
+            frm.MdiParent = this;
+            frm.Show();
         }
 
+        private void departmentToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/HRConfiguration/HRMSetting/DepartmentSetting.aspx");
+        }
         private void sectionToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+
 
             if ((Application.OpenForms["Form_Section_name"] as Form_Section_name) != null)
             {
@@ -5328,16 +5346,17 @@ namespace TechDefenderSbd_HRM.Leave
 
         private void designationToolStripMenuItem1_Click(object sender, EventArgs e)
         {
-            if ((Application.OpenForms["Form_Designation"] as Form_Designation) != null)
-            {
-                MessageBox.Show("This Fantion Al-ready Open");
-            }
-            else
-            {
-                Form_Designation from = new Form_Designation();
-                from.MdiParent = this;
-                from.Show();
-            }
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/HRConfiguration/HRMSetting/DesignationInformation.aspx");
+            //if ((Application.OpenForms["Form_Designation"] as Form_Designation) != null)
+            //{
+            //    MessageBox.Show("This Fantion Al-ready Open");
+            //}
+            //else
+            //{
+            //    Form_Designation from = new Form_Designation();
+            //    from.MdiParent = this;
+            //    from.Show();
+            //}
         }
 
         private void categoryToolStripMenuItem_Click(object sender, EventArgs e)
