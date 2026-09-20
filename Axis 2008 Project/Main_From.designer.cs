@@ -161,6 +161,7 @@
             this.toolStripStatusLabel12 = new System.Windows.Forms.ToolStripStatusLabel();
             this.colorDialog1 = new System.Windows.Forms.ColorDialog();
             this.dateTimePicker2 = new System.Windows.Forms.DateTimePicker();
+            this.randomAbsentManualAttendanceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1.SuspendLayout();
             this.menuStrip3.SuspendLayout();
             this.statusStrip2.SuspendLayout();
@@ -753,7 +754,8 @@
             this.generalDayDeclaretionToolStripMenuItem,
             this.timeAdjustmentToolStripMenuItem,
             this.menualToolStripMenuItem,
-            this.latePermissionEntryToolStripMenuItem});
+            this.latePermissionEntryToolStripMenuItem,
+            this.randomAbsentManualAttendanceToolStripMenuItem});
             this.Menu_Attendance.Name = "Menu_Attendance";
             this.Menu_Attendance.Size = new System.Drawing.Size(95, 23);
             this.Menu_Attendance.Text = "Attendance";
@@ -761,49 +763,49 @@
             // getPunchToolStripMenuItem
             // 
             this.getPunchToolStripMenuItem.Name = "getPunchToolStripMenuItem";
-            this.getPunchToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.getPunchToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.getPunchToolStripMenuItem.Text = "Get Punch";
             this.getPunchToolStripMenuItem.Click += new System.EventHandler(this.getPunchToolStripMenuItem_Click_1);
             // 
             // prToolStripMenuItem
             // 
             this.prToolStripMenuItem.Name = "prToolStripMenuItem";
-            this.prToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.prToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.prToolStripMenuItem.Text = "Process Attendance";
             this.prToolStripMenuItem.Click += new System.EventHandler(this.prToolStripMenuItem_Click);
             // 
             // manualAttendanceToolStripMenuItem2
             // 
             this.manualAttendanceToolStripMenuItem2.Name = "manualAttendanceToolStripMenuItem2";
-            this.manualAttendanceToolStripMenuItem2.Size = new System.Drawing.Size(237, 24);
+            this.manualAttendanceToolStripMenuItem2.Size = new System.Drawing.Size(321, 24);
             this.manualAttendanceToolStripMenuItem2.Text = "Manual Attendance";
             this.manualAttendanceToolStripMenuItem2.Click += new System.EventHandler(this.manualAttendanceToolStripMenuItem2_Click);
             // 
             // teamSetupForShiftToolStripMenuItem
             // 
             this.teamSetupForShiftToolStripMenuItem.Name = "teamSetupForShiftToolStripMenuItem";
-            this.teamSetupForShiftToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.teamSetupForShiftToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.teamSetupForShiftToolStripMenuItem.Text = "Team Setup For Shift";
             this.teamSetupForShiftToolStripMenuItem.Click += new System.EventHandler(this.teamSetupForShiftToolStripMenuItem_Click);
             // 
             // shiftChangingToolStripMenuItem1
             // 
             this.shiftChangingToolStripMenuItem1.Name = "shiftChangingToolStripMenuItem1";
-            this.shiftChangingToolStripMenuItem1.Size = new System.Drawing.Size(237, 24);
+            this.shiftChangingToolStripMenuItem1.Size = new System.Drawing.Size(321, 24);
             this.shiftChangingToolStripMenuItem1.Text = "Shift Changing";
             this.shiftChangingToolStripMenuItem1.Click += new System.EventHandler(this.shiftChangingToolStripMenuItem1_Click);
             // 
             // generalDayDeclaretionToolStripMenuItem
             // 
             this.generalDayDeclaretionToolStripMenuItem.Name = "generalDayDeclaretionToolStripMenuItem";
-            this.generalDayDeclaretionToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.generalDayDeclaretionToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.generalDayDeclaretionToolStripMenuItem.Text = "General Day Declaretion";
             this.generalDayDeclaretionToolStripMenuItem.Click += new System.EventHandler(this.generalDayDeclaretionToolStripMenuItem_Click);
             // 
             // timeAdjustmentToolStripMenuItem
             // 
             this.timeAdjustmentToolStripMenuItem.Name = "timeAdjustmentToolStripMenuItem";
-            this.timeAdjustmentToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.timeAdjustmentToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.timeAdjustmentToolStripMenuItem.Text = "Time Adjustment";
             this.timeAdjustmentToolStripMenuItem.Visible = false;
             this.timeAdjustmentToolStripMenuItem.Click += new System.EventHandler(this.timeAdjustmentToolStripMenuItem_Click);
@@ -811,14 +813,14 @@
             // menualToolStripMenuItem
             // 
             this.menualToolStripMenuItem.Name = "menualToolStripMenuItem";
-            this.menualToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.menualToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.menualToolStripMenuItem.Text = "Menual Single Punch";
             this.menualToolStripMenuItem.Click += new System.EventHandler(this.menualToolStripMenuItem_Click);
             // 
             // latePermissionEntryToolStripMenuItem
             // 
             this.latePermissionEntryToolStripMenuItem.Name = "latePermissionEntryToolStripMenuItem";
-            this.latePermissionEntryToolStripMenuItem.Size = new System.Drawing.Size(237, 24);
+            this.latePermissionEntryToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
             this.latePermissionEntryToolStripMenuItem.Text = "Late Permission Entry";
             this.latePermissionEntryToolStripMenuItem.Click += new System.EventHandler(this.latePermissionEntryToolStripMenuItem_Click);
             // 
@@ -1226,6 +1228,13 @@
             this.dateTimePicker2.Value = new System.DateTime(2024, 12, 31, 10, 24, 0, 0);
             this.dateTimePicker2.Visible = false;
             // 
+            // randomAbsentManualAttendanceToolStripMenuItem
+            // 
+            this.randomAbsentManualAttendanceToolStripMenuItem.Name = "randomAbsentManualAttendanceToolStripMenuItem";
+            this.randomAbsentManualAttendanceToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
+            this.randomAbsentManualAttendanceToolStripMenuItem.Text = "Random Absent (Manual Attendance)";
+            this.randomAbsentManualAttendanceToolStripMenuItem.Click += new System.EventHandler(this.randomAbsentManualAttendanceToolStripMenuItem_Click);
+            // 
             // Main_From
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1395,5 +1404,6 @@
         private System.Windows.Forms.ToolStripMenuItem billInformationToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem billInformationToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem billApprovedToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem randomAbsentManualAttendanceToolStripMenuItem;
     }
 }

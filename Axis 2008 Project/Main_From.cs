@@ -5316,32 +5316,33 @@ namespace TechDefenderSbd_HRM.Leave
         }
         private void sectionToolStripMenuItem1_Click(object sender, EventArgs e)
         {
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/HRConfiguration/HRMSetting/SectionInformation.aspx");
 
-
-            if ((Application.OpenForms["Form_Section_name"] as Form_Section_name) != null)
-            {
-                MessageBox.Show("This Fantion Al-ready Open");
-            }
-            else
-            {
-                Form_Section_name from = new Form_Section_name();
-                from.MdiParent = this;
-                from.Show();
-            }
+            //if ((Application.OpenForms["Form_Section_name"] as Form_Section_name) != null)
+            //{
+            //    MessageBox.Show("This Fantion Al-ready Open");
+            //}
+            //else
+            //{
+            //    Form_Section_name from = new Form_Section_name();
+            //    from.MdiParent = this;
+            //    from.Show();
+            //}
         }
 
         private void lineToolStripMenuItem1_Click(object sender, EventArgs e)
         {
-            if ((Application.OpenForms["Form_Line_Name"] as Form_Line_Name) != null)
-            {
-                MessageBox.Show("This Fantion Al-ready Open");
-            }
-            else
-            {
-                Form_Line_Name from = new Form_Line_Name();
-                from.MdiParent = this;
-                from.Show();
-            }
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/HRConfiguration/HRMSetting/CreateSubSection.aspx");
+            //if ((Application.OpenForms["Form_Line_Name"] as Form_Line_Name) != null)
+            //{
+            //    MessageBox.Show("This Fantion Al-ready Open");
+            //}
+            //else
+            //{
+            //    Form_Line_Name from = new Form_Line_Name();
+            //    from.MdiParent = this;
+            //    from.Show();
+            //}
         }
 
         private void designationToolStripMenuItem1_Click(object sender, EventArgs e)
@@ -5361,16 +5362,17 @@ namespace TechDefenderSbd_HRM.Leave
 
         private void categoryToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if ((Application.OpenForms["Form_Catagory"] as Form_Catagory) != null)
-            {
-                MessageBox.Show("This Fantion Al-ready Open");
-            }
-            else
-            {
-                Form_Catagory from = new Form_Catagory();
-                from.MdiParent = this;
-                from.Show();
-            }
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/HRConfiguration/HRMSetting/CreateCategory.aspx");
+            //if ((Application.OpenForms["Form_Catagory"] as Form_Catagory) != null)
+            //{
+            //    MessageBox.Show("This Fantion Al-ready Open");
+            //}
+            //else
+            //{
+            //    Form_Catagory from = new Form_Catagory();
+            //    from.MdiParent = this;
+            //    from.Show();
+            //}
         }
 
         private void workTypeToolStripMenuItem2_Click(object sender, EventArgs e)
@@ -7443,6 +7445,11 @@ namespace TechDefenderSbd_HRM.Leave
                 from.MdiParent = this;
                 from.Show();
             }
+        }
+
+        private void randomAbsentManualAttendanceToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/AttendanceManagementSystem/RandomAbsentAttendance.aspx");
         }
     }
 }
