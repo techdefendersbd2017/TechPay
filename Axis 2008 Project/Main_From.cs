@@ -6375,16 +6375,17 @@ namespace TechDefenderSbd_HRM.Leave
 
         private void getPunchToolStripMenuItem_Click_1(object sender, EventArgs e)
         {
-            if ((Application.OpenForms["Form_Gate_Data"] as Form_Gate_Data) != null)
-            {
-                MessageBox.Show("This Fantion Al-ready Open");
-            }
-            else
-            {
-                Form_Gate_Data from = new Form_Gate_Data();
-                from.MdiParent = this;
-                from.Show();
-            }
+            OpenWebPage("http://www.es.techdefendersbd.com/HRMPayroll/AttendanceManagementSystem/PunchDataImport.aspx");
+            //if ((Application.OpenForms["Form_Gate_Data"] as Form_Gate_Data) != null)
+            //{
+            //    MessageBox.Show("This Fantion Al-ready Open");
+            //}
+            //else
+            //{
+            //    Form_Gate_Data from = new Form_Gate_Data();
+            //    from.MdiParent = this;
+            //    from.Show();
+            //}
         }
 
         private void deductionOrEarningApprovalToolStripMenuItem_Click(object sender, EventArgs e)

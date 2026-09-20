@@ -41,16 +41,16 @@
             // 
             this.panel3.Controls.Add(this.button2);
             this.panel3.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.panel3.Location = new System.Drawing.Point(0, 605);
+            this.panel3.Location = new System.Drawing.Point(0, 721);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1296, 35);
+            this.panel3.Size = new System.Drawing.Size(1250, 35);
             this.panel3.TabIndex = 0;
             // 
             // button2
             // 
             this.button2.Dock = System.Windows.Forms.DockStyle.Right;
             this.button2.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.Location = new System.Drawing.Point(1177, 0);
+            this.button2.Location = new System.Drawing.Point(1131, 0);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(119, 35);
             this.button2.TabIndex = 0;
@@ -64,7 +64,7 @@
             this.panel4.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel4.Location = new System.Drawing.Point(0, 0);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(1296, 605);
+            this.panel4.Size = new System.Drawing.Size(1250, 721);
             this.panel4.TabIndex = 1;
             // 
             // webView22
@@ -75,13 +75,13 @@
             this.webView22.Dock = System.Windows.Forms.DockStyle.Fill;
             this.webView22.Location = new System.Drawing.Point(0, 0);
             this.webView22.Name = "webView22";
-            this.webView22.Size = new System.Drawing.Size(1296, 605);
+            this.webView22.Size = new System.Drawing.Size(1250, 721);
             this.webView22.TabIndex = 0;
             this.webView22.ZoomFactor = 1D;
             // 
             // WebView
             // 
-            this.ClientSize = new System.Drawing.Size(1296, 640);
+            this.ClientSize = new System.Drawing.Size(1250, 756);
             this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel3);
             this.Name = "WebView";

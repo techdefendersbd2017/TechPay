@@ -221,6 +221,8 @@ namespace TechDefenderSbd_HRM.Attendance
                             cmd.CommandType = CommandType.StoredProcedure;
                             cmd.Parameters.Add("@Id_no", SqlDbType.BigInt);
                             cmd.Parameters["@Id_no"].Value = (row.Cells[1].Value);
+                            cmd.Parameters.Add("@punch_Date", SqlDbType.DateTime);
+                            cmd.Parameters["@punch_Date"].Value = (row.Cells[4].Value);
                             cmd.Parameters.Add("@punch_time", SqlDbType.DateTime);
                             cmd.Parameters["@punch_time"].Value = (row.Cells[4].Value);
                             cmd.ExecuteNonQuery();
