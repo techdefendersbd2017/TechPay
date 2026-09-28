@@ -109,6 +109,7 @@
             this.timeAdjustmentToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menualToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.latePermissionEntryToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.randomAbsentManualAttendanceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.Menu_Payroll = new System.Windows.Forms.ToolStripMenuItem();
             this.paySystemToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.monthlyIncrementToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
@@ -161,7 +162,6 @@
             this.toolStripStatusLabel12 = new System.Windows.Forms.ToolStripStatusLabel();
             this.colorDialog1 = new System.Windows.Forms.ColorDialog();
             this.dateTimePicker2 = new System.Windows.Forms.DateTimePicker();
-            this.randomAbsentManualAttendanceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1.SuspendLayout();
             this.menuStrip3.SuspendLayout();
             this.statusStrip2.SuspendLayout();
@@ -344,82 +344,83 @@
             // departmentToolStripMenuItem1
             // 
             this.departmentToolStripMenuItem1.Name = "departmentToolStripMenuItem1";
-            this.departmentToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.departmentToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.departmentToolStripMenuItem1.Text = "Department";
             this.departmentToolStripMenuItem1.Click += new System.EventHandler(this.departmentToolStripMenuItem1_Click);
             // 
             // sectionToolStripMenuItem1
             // 
             this.sectionToolStripMenuItem1.Name = "sectionToolStripMenuItem1";
-            this.sectionToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.sectionToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.sectionToolStripMenuItem1.Text = "Section";
             this.sectionToolStripMenuItem1.Click += new System.EventHandler(this.sectionToolStripMenuItem1_Click);
             // 
             // lineToolStripMenuItem1
             // 
             this.lineToolStripMenuItem1.Name = "lineToolStripMenuItem1";
-            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.lineToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.lineToolStripMenuItem1.Text = "Line";
             this.lineToolStripMenuItem1.Click += new System.EventHandler(this.lineToolStripMenuItem1_Click);
             // 
             // designationToolStripMenuItem1
             // 
             this.designationToolStripMenuItem1.Name = "designationToolStripMenuItem1";
-            this.designationToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.designationToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.designationToolStripMenuItem1.Text = "Designation";
             this.designationToolStripMenuItem1.Click += new System.EventHandler(this.designationToolStripMenuItem1_Click);
             // 
             // categoryToolStripMenuItem
             // 
             this.categoryToolStripMenuItem.Name = "categoryToolStripMenuItem";
-            this.categoryToolStripMenuItem.Size = new System.Drawing.Size(178, 24);
+            this.categoryToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
             this.categoryToolStripMenuItem.Text = "Category";
             this.categoryToolStripMenuItem.Click += new System.EventHandler(this.categoryToolStripMenuItem_Click);
             // 
             // floorToolStripMenuItem1
             // 
             this.floorToolStripMenuItem1.Name = "floorToolStripMenuItem1";
-            this.floorToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.floorToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.floorToolStripMenuItem1.Text = "Floor";
+            this.floorToolStripMenuItem1.Click += new System.EventHandler(this.floorToolStripMenuItem1_Click);
             // 
             // workTypeToolStripMenuItem2
             // 
             this.workTypeToolStripMenuItem2.Name = "workTypeToolStripMenuItem2";
-            this.workTypeToolStripMenuItem2.Size = new System.Drawing.Size(178, 24);
+            this.workTypeToolStripMenuItem2.Size = new System.Drawing.Size(180, 24);
             this.workTypeToolStripMenuItem2.Text = "Work Type";
             this.workTypeToolStripMenuItem2.Click += new System.EventHandler(this.workTypeToolStripMenuItem2_Click);
             // 
             // workTypeToolStripMenuItem1
             // 
             this.workTypeToolStripMenuItem1.Name = "workTypeToolStripMenuItem1";
-            this.workTypeToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.workTypeToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.workTypeToolStripMenuItem1.Text = "Weekly Holiday";
             // 
             // divisionToolStripMenuItem1
             // 
             this.divisionToolStripMenuItem1.Name = "divisionToolStripMenuItem1";
-            this.divisionToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.divisionToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.divisionToolStripMenuItem1.Text = "Division";
             this.divisionToolStripMenuItem1.Click += new System.EventHandler(this.divisionToolStripMenuItem1_Click);
             // 
             // districtToolStripMenuItem1
             // 
             this.districtToolStripMenuItem1.Name = "districtToolStripMenuItem1";
-            this.districtToolStripMenuItem1.Size = new System.Drawing.Size(178, 24);
+            this.districtToolStripMenuItem1.Size = new System.Drawing.Size(180, 24);
             this.districtToolStripMenuItem1.Text = "District";
             this.districtToolStripMenuItem1.Click += new System.EventHandler(this.districtToolStripMenuItem1_Click);
             // 
             // upzilaToolStripMenuItem
             // 
             this.upzilaToolStripMenuItem.Name = "upzilaToolStripMenuItem";
-            this.upzilaToolStripMenuItem.Size = new System.Drawing.Size(178, 24);
+            this.upzilaToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
             this.upzilaToolStripMenuItem.Text = "Upzila";
             this.upzilaToolStripMenuItem.Click += new System.EventHandler(this.upzilaToolStripMenuItem_Click);
             // 
             // jobDiscriptionToolStripMenuItem
             // 
             this.jobDiscriptionToolStripMenuItem.Name = "jobDiscriptionToolStripMenuItem";
-            this.jobDiscriptionToolStripMenuItem.Size = new System.Drawing.Size(178, 24);
+            this.jobDiscriptionToolStripMenuItem.Size = new System.Drawing.Size(180, 24);
             this.jobDiscriptionToolStripMenuItem.Text = "Job Discription";
             this.jobDiscriptionToolStripMenuItem.Click += new System.EventHandler(this.jobDiscriptionToolStripMenuItem_Click);
             // 
@@ -824,6 +825,13 @@
             this.latePermissionEntryToolStripMenuItem.Text = "Late Permission Entry";
             this.latePermissionEntryToolStripMenuItem.Click += new System.EventHandler(this.latePermissionEntryToolStripMenuItem_Click);
             // 
+            // randomAbsentManualAttendanceToolStripMenuItem
+            // 
+            this.randomAbsentManualAttendanceToolStripMenuItem.Name = "randomAbsentManualAttendanceToolStripMenuItem";
+            this.randomAbsentManualAttendanceToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
+            this.randomAbsentManualAttendanceToolStripMenuItem.Text = "Random Absent (Manual Attendance)";
+            this.randomAbsentManualAttendanceToolStripMenuItem.Click += new System.EventHandler(this.randomAbsentManualAttendanceToolStripMenuItem_Click);
+            // 
             // Menu_Payroll
             // 
             this.Menu_Payroll.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -1227,13 +1235,6 @@
             this.dateTimePicker2.TabIndex = 9;
             this.dateTimePicker2.Value = new System.DateTime(2024, 12, 31, 10, 24, 0, 0);
             this.dateTimePicker2.Visible = false;
-            // 
-            // randomAbsentManualAttendanceToolStripMenuItem
-            // 
-            this.randomAbsentManualAttendanceToolStripMenuItem.Name = "randomAbsentManualAttendanceToolStripMenuItem";
-            this.randomAbsentManualAttendanceToolStripMenuItem.Size = new System.Drawing.Size(321, 24);
-            this.randomAbsentManualAttendanceToolStripMenuItem.Text = "Random Absent (Manual Attendance)";
-            this.randomAbsentManualAttendanceToolStripMenuItem.Click += new System.EventHandler(this.randomAbsentManualAttendanceToolStripMenuItem_Click);
             // 
             // Main_From
             // 

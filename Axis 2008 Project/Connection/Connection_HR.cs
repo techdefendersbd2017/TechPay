@@ -12,22 +12,17 @@ namespace TechDefenderSbd_HRM.Connection
     public class Connection_HR
     {
         private SqlConnection con;
-        string dblogin = "techdefendersbd";
+        string dblogin = "techdefenders_bd";
         string dbpassword = "KamrujamaN@12110";
-        string dbServer = @"103.125.255.14,9436";
+        string dbServer = @"103.125.255.21,9438";
         string dbName = "techpay";
-        //string dblogin = "sa";
-        //string dbpassword = "bip1#";
-        //string dbServer = @".";
-        //string dbName = "NexaPayroll";
 
 
         private SqlCommand command;
         private Dictionary<string, object> ParamList;
         public Connection_HR()
         {
-            //con = new SqlConnection(@"Server =  .; Database = NexaPayroll; User Id = sa; Password = bip1#;");
-            con = new SqlConnection(@"Server =  103.125.255.14,9436; Database = techpay; User Id = techdefendersbd; Password = KamrujamaN@12110;");
+            con = new SqlConnection(@"Server = 103.125.255.21,9438; Database = techpay; User Id = techdefenders_bd; Password = KamrujamaN@12110;");
 
             ParamList = new Dictionary<string, object>();
         }
