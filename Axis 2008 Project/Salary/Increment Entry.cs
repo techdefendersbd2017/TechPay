@@ -326,101 +326,101 @@ namespace TechDefenderSbd_HRM.Salary
                 con.Close();
             }
             //========================Inc_TB_Catagory
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Catagory_Name from TB_Catagory order By Catagory_Name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                Inc_comboBox_Catagory.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                Inc_comboBox_Catagory.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                Inc_comboBox_Catagory.AutoCompleteCustomSource = Auto_search;
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Catagory_Name from TB_Catagory order By Catagory_Name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    Inc_comboBox_Catagory.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    Inc_comboBox_Catagory.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    Inc_comboBox_Catagory.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
+            //}
+            //con.Close();
             //========================Pro_TB_Catagory
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Catagory_Name from TB_Catagory order By Catagory_Name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                comboBox13.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                comboBox13.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                comboBox13.AutoCompleteCustomSource = Auto_search;
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Catagory_Name from TB_Catagory order By Catagory_Name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    comboBox13.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    comboBox13.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    comboBox13.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
+            //}
+            //con.Close();
             //========================TB_Department
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Department_Name from TB_Department order By Department_Name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                Inc_comboBox_Department.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                Inc_comboBox_Department.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                Inc_comboBox_Department.AutoCompleteCustomSource = Auto_search;
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Department_Name from TB_Department order By Department_Name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    Inc_comboBox_Department.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    Inc_comboBox_Department.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    Inc_comboBox_Department.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
-            //========================TB_Section
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Section_Name from TB_Section order By Section_Name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                Inc_C_Section.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                Inc_C_Section.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                Inc_C_Section.AutoCompleteCustomSource = Auto_search;
+            //}
+            //con.Close();
+            ////========================TB_Section
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Section_Name from TB_Section order By Section_Name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    Inc_C_Section.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    Inc_C_Section.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    Inc_C_Section.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
-            //========================TB_Line
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Line_Name from TB_Line order By Line_Name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                Inc_comboBox_Line.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                Inc_comboBox_Line.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                Inc_comboBox_Line.AutoCompleteCustomSource = Auto_search;
+            //}
+            //con.Close();
+            ////========================TB_Line
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Line_Name from TB_Line order By Line_Name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    Inc_comboBox_Line.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    Inc_comboBox_Line.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    Inc_comboBox_Line.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
-            //========================TB_Line
-            con = conn.openConnection();
-            {
-                cmd = new SqlCommand("Select Desigation_name from TB_Designation order By Desigation_name asc ", con);
-                SqlDataReader reader = cmd.ExecuteReader();
-                AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
-                while (reader.Read())
-                {
-                    Auto_search.Add(reader.GetString(0));
-                }
-                Inc_comboBox_Designation.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
-                Inc_comboBox_Designation.AutoCompleteSource = AutoCompleteSource.CustomSource;
-                Inc_comboBox_Designation.AutoCompleteCustomSource = Auto_search;
+            //}
+            //con.Close();
+            ////========================TB_Line
+            //con = conn.openConnection();
+            //{
+            //    cmd = new SqlCommand("Select Desigation_name from TB_Designation order By Desigation_name asc ", con);
+            //    SqlDataReader reader = cmd.ExecuteReader();
+            //    AutoCompleteStringCollection Auto_search = new AutoCompleteStringCollection();
+            //    while (reader.Read())
+            //    {
+            //        Auto_search.Add(reader.GetString(0));
+            //    }
+            //    Inc_comboBox_Designation.AutoCompleteMode = AutoCompleteMode.SuggestAppend;
+            //    Inc_comboBox_Designation.AutoCompleteSource = AutoCompleteSource.CustomSource;
+            //    Inc_comboBox_Designation.AutoCompleteCustomSource = Auto_search;
 
-            }
-            con.Close();
+            //}
+            //con.Close();
 
             if (comboBox10.Text == "Yes")
             {
