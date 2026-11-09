@@ -110,6 +110,7 @@
             this.dateTimePicker4 = new System.Windows.Forms.DateTimePicker();
             this.textBox4 = new System.Windows.Forms.TextBox();
             this.tabPage3 = new System.Windows.Forms.TabPage();
+            this.button20 = new System.Windows.Forms.Button();
             this.comboBox_Inc_Promotion = new System.Windows.Forms.ComboBox();
             this.label35 = new System.Windows.Forms.Label();
             this.label36 = new System.Windows.Forms.Label();
@@ -154,7 +155,6 @@
             this.label44 = new System.Windows.Forms.Label();
             this.label45 = new System.Windows.Forms.Label();
             this.label46 = new System.Windows.Forms.Label();
-            this.button20 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).BeginInit();
             this.tabControl1.SuspendLayout();
@@ -1169,6 +1169,18 @@
             this.tabPage3.Text = "Increment with Promotion";
             this.tabPage3.UseVisualStyleBackColor = true;
             // 
+            // button20
+            // 
+            this.button20.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.button20.Font = new System.Drawing.Font("Calibri", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button20.Location = new System.Drawing.Point(194, 474);
+            this.button20.Name = "button20";
+            this.button20.Size = new System.Drawing.Size(97, 26);
+            this.button20.TabIndex = 160;
+            this.button20.Text = "View pending";
+            this.button20.UseVisualStyleBackColor = true;
+            this.button20.Click += new System.EventHandler(this.button20_Click_1);
+            // 
             // comboBox_Inc_Promotion
             // 
             this.comboBox_Inc_Promotion.Font = new System.Drawing.Font("Calibri", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -1660,18 +1672,6 @@
             this.label46.Size = new System.Drawing.Size(65, 18);
             this.label46.TabIndex = 135;
             this.label46.Text = "User ID :";
-            // 
-            // button20
-            // 
-            this.button20.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.button20.Font = new System.Drawing.Font("Calibri", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button20.Location = new System.Drawing.Point(194, 474);
-            this.button20.Name = "button20";
-            this.button20.Size = new System.Drawing.Size(97, 26);
-            this.button20.TabIndex = 160;
-            this.button20.Text = "View pending";
-            this.button20.UseVisualStyleBackColor = true;
-            this.button20.Click += new System.EventHandler(this.button20_Click_1);
             // 
             // Increment_Entry
             // 

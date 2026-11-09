@@ -78,7 +78,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
             con.Open();
             {
                 // Check if Designation_Code already exists
-                SqlCommand checkCmd = new SqlCommand("SELECT COUNT(*) FROM [techdefendersbd].[tb_Job_Description] WHERE Designation_Code = @DesignationCode", con);
+                SqlCommand checkCmd = new SqlCommand("SELECT COUNT(*) FROM [tb_Job_Description] WHERE Designation_Code = @DesignationCode", con);
                 checkCmd.Parameters.AddWithValue("@DesignationCode", comboBox1.SelectedValue ?? DBNull.Value);
 
                 int count = (int)checkCmd.ExecuteScalar();
@@ -89,7 +89,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
                 }
                 else
                 {
-                    SqlCommand cmd = new SqlCommand(@"INSERT INTO [techdefendersbd].[tb_Job_Description](enty_Code, Designation_Code, Purpose_the_work, Responsibilities, Report_To1, Report_To2) 
+                    SqlCommand cmd = new SqlCommand(@"INSERT INTO [tb_Job_Description](enty_Code, Designation_Code, Purpose_the_work, Responsibilities, Report_To1, Report_To2) 
                                         VALUES (@EntyCode, @DesignationCode, @PurposeWork, @Responsibilities, @ReportTo1, @ReportTo2)", con);
 
                     // Generate a unique entry code (e.g., using GUID)

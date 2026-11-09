@@ -84,7 +84,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
                 listView1.Items.Clear();
                 try
                 {
-                    string sql = "Select * from TB_Company where Company_Code<>1";
+                    string sql = "Select * from TB_Company";
                     con = Bip.openConnection();
                     cmd = new SqlCommand(sql, con);
                     SqlDataReader reader = cmd.ExecuteReader();
@@ -155,7 +155,7 @@ namespace TechDefenderSbd_HRM.Settings.Company
                 listView1.Items.Clear();
                 try
                 {
-                    string sql = "Select * from TB_Company where Company_Code<>1";
+                    string sql = "Select * from TB_Company ";
                     con = Bip.openConnection();
                     cmd = new SqlCommand(sql, con);
                     SqlDataReader reader = cmd.ExecuteReader();

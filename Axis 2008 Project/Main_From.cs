@@ -3272,17 +3272,17 @@ namespace TechDefenderSbd_HRM.Leave
 
         private void Menu_Items_Company_Setting_Click(object sender, EventArgs e)
         {
-            OpenWebPage("http://www.es.techdefendersbd.com/MasterConfiguration/OrganizationMaster/GroupInformation.aspx");
-            //if ((Application.OpenForms["Form_Company_Name"] as Form_Company_Name) != null)
-            //{
-            //    MessageBox.Show("This Fantion Al-ready Open");
-            //}
-            //else
-            //{
-            //    Form_Company_Name from = new Form_Company_Name();
-            //    from.MdiParent = this;
-            //    from.Show();
-            //}
+            //OpenWebPage("http://www.es.techdefendersbd.com/MasterConfiguration/OrganizationMaster/GroupInformation.aspx");
+            if ((Application.OpenForms["Form_Company_Name"] as Form_Company_Name) != null)
+            {
+                MessageBox.Show("This Fantion Al-ready Open");
+            }
+            else
+            {
+                Form_Company_Name from = new Form_Company_Name();
+                from.MdiParent = this;
+                from.Show();
+            }
         }
 
         private void Menu_Items_Brunch_Click(object sender, EventArgs e)

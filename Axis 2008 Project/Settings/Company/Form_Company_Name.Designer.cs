@@ -175,7 +175,7 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(32, 337);
+            this.button1.Location = new System.Drawing.Point(243, 523);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(57, 31);
             this.button1.TabIndex = 12;
@@ -196,7 +196,7 @@
             // 
             // button3
             // 
-            this.button3.Location = new System.Drawing.Point(334, 341);
+            this.button3.Location = new System.Drawing.Point(232, 340);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(90, 28);
             this.button3.TabIndex = 14;
@@ -206,7 +206,7 @@
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(430, 341);
+            this.button4.Location = new System.Drawing.Point(417, 526);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(90, 28);
             this.button4.TabIndex = 15;
@@ -221,6 +221,7 @@
             this.columnHeader6});
             this.listView1.FullRowSelect = true;
             this.listView1.GridLines = true;
+            this.listView1.HideSelection = false;
             this.listView1.Location = new System.Drawing.Point(607, 6);
             this.listView1.Name = "listView1";
             this.listView1.Size = new System.Drawing.Size(437, 370);
@@ -352,7 +353,7 @@
             // 
             // button5
             // 
-            this.button5.Location = new System.Drawing.Point(232, 340);
+            this.button5.Location = new System.Drawing.Point(317, 526);
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(90, 28);
             this.button5.TabIndex = 29;
@@ -380,7 +381,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1046, 381);
+            this.ClientSize = new System.Drawing.Size(1046, 385);
             this.Controls.Add(this.label12);
             this.Controls.Add(this.textBox7);
             this.Controls.Add(this.button5);

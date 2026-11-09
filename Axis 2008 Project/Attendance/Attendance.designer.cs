@@ -902,7 +902,7 @@
             dataGridViewCellStyle9.Font = new System.Drawing.Font("Comic Sans MS", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dataGridView8.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle9;
             this.dataGridView8.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView8.Location = new System.Drawing.Point(607, 228);
+            this.dataGridView8.Location = new System.Drawing.Point(1020, 418);
             this.dataGridView8.Name = "dataGridView8";
             this.dataGridView8.Size = new System.Drawing.Size(216, 191);
             this.dataGridView8.TabIndex = 157;
