@@ -52,28 +52,6 @@ namespace TechDefenderSbd_HRM.Attendance
             {
                 row.Cells[Column1.Name].Value = true;
             }
-            // else if (comboBox1.Text != "" && textBox1.Text != "")
-            //{
-            //    DataTable dt = null;
-            //    dt = new DataTable();
-            //    con = conn.openConnection();
-            //    string query = "SELECT ID_no,Name,Designation,Work_date,cast(org_in_time as time) as org_in_time,cast(org_out_time as time) as org_out_time,OT_Hours FROM Attendance_View where ID_no in('" + textBox1.Text + "') and Department=('" + comboBox1.Text + "') and Work_date='" + dateTimePicker1.Text + "'";
-            //    SqlDataAdapter adpt = new SqlDataAdapter(query, con);
-            //    adpt.Fill(dt);
-            //    con.Close();
-            //    dataGridView1.DataSource = dt;
-            //}
-            //else if (comboBox1.Text != "")
-            //{
-            //    DataTable dt = null;
-            //    dt = new DataTable();
-            //    con = conn.openConnection();
-            //    string query = "SELECT ID_no,Name,Designation,Work_date,cast(org_in_time as time) as org_in_time,cast(org_out_time as time) as org_out_time,OT_Hours FROM Attendance_View where Department=('" + comboBox1.Text + "') and Work_date='" + dateTimePicker1.Text + "'";
-            //    SqlDataAdapter adpt = new SqlDataAdapter(query, con);
-            //    adpt.Fill(dt);
-            //    con.Close();
-            //    dataGridView1.DataSource = dt;
-            //}
         }
 
         private void comboBox1_Click(object sender, EventArgs e)

@@ -119,6 +119,7 @@
             // 
             this.listView1.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
             this.columnHeader1});
+            this.listView1.HideSelection = false;
             this.listView1.Location = new System.Drawing.Point(12, 169);
             this.listView1.Name = "listView1";
             this.listView1.Size = new System.Drawing.Size(226, 308);
@@ -144,7 +145,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(247, 489);
+            this.ClientSize = new System.Drawing.Size(250, 489);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.listView1);
             this.Controls.Add(this.textBox3);
